@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE / local
+.idea/
+.vscode/
+.codegraph/
+
+# Secrets
+.env
+*.key
+
+# Model artifacts
+save_model/
+*.pkl
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.model
+
+# Large generated datasets
+process_*.csv
+
+# OS
+.DS_Store
+Thumbs.db
